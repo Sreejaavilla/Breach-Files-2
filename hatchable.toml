@@ -1,0 +1,5 @@
+# Hatchable project manifest. This file marks the folder as a
+# Hatchable project and declares the services it uses.
+# Reference: https://hatchable.com/docs/developers/config
+name = "The Breach Files"
+description = "A cinematic digital forensics and incident-response competition platform for Case 07: The Glasshouse Incident, supporting individual and team competitions with strictly sequential five-stage investigation progression."
