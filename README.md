@@ -2,7 +2,7 @@
 
 [![Deploy to Hatchable](https://hatchable.com/deploy-button.svg)](https://hatchable.com/deploy?repo=https://github.com/Sreejaavilla/Breach-Files-2)
 
-A cinematic digital forensics and incident-response competition platform for Case 07: The Glasshouse Incident, supporting individual and team competitions with strictly sequential five-stage investigation progression.
+A cinematic digital forensics and incident-response competition platform for Case 07: The Glasshouse Incident, supporting individual participation with strictly sequential five-stage investigation progression.
 
 This folder is a complete Hatchable project. Everything the app needs is in these files: pages, API routes, database migrations, seed data, and the hatchable.toml manifest that declares the services and keys it uses.
 
